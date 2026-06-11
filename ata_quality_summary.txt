@@ -1,0 +1,19 @@
+Datasets Loaded: 10
+
+Missing Values:
+- Dataset A: X
+- Dataset B: Y
+
+Duplicates:
+- Dataset A: X
+
+AMFI Validation:
+- Total Scheme Codes: X
+- Missing Codes: Y
+
+Observations:
+- Date columns require conversion
+- Some missing values detected
+- Data ingestion completed successfully
+
+
